@@ -1,0 +1,42 @@
+parameter,value,unit,provenance
+J_11,0.143956,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_12,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_13,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_21,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_22,0.18516769,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_23,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_31,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_32,0,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+J_33,0.06121169,kg*m^2,Spacecraft.xprt: k_0; Macro_16
+Kp_x,0.00324,N*m,Spacecraft.xprt: Macro_18/LangBlock_0
+Kp_y,0.00417,N*m,Spacecraft.xprt: Macro_18/LangBlock_0
+Kp_z,0.00138,N*m,Spacecraft.xprt: Macro_18/LangBlock_0
+Kd_x,0.03455,N*m*s/rad,Spacecraft.xprt: Macro_18/LangBlock_0
+Kd_y,0.04444,N*m*s/rad,Spacecraft.xprt: Macro_18/LangBlock_0
+Kd_z,0.01469,N*m*s/rad,Spacecraft.xprt: Macro_18/LangBlock_0
+orbit_rate,0.001106783615,rad/s,Spacecraft.xprt: Macro_18/LangBlock_0
+gravity_mu,3.986004415e14,m^3/s^2,Spacecraft.xprt: Macro_0/LangBlock_0
+wheel_torque_limit,0.008,N*m,Spacecraft.xprt: Macro_17/LineLimit_0
+wheel_momentum_limit,0.05,N*m*s,Spacecraft.xprt: Macro_17/LangBlock_0
+wheel_motor_time_constant,0.00629,s,Spacecraft.xprt: Macro_17/InerсZveno1_0; model assumption
+magnetic_unload_gain,1e-4,1/s,Spacecraft.xprt: Macro_20/LangBlock_1
+magnetic_dipole_limit,0.2,A*m^2,Spacecraft.xprt: Macro_20/LineLimit_0
+magnetic_min_field_squared,1e-20,T^2,Spacecraft.xprt: Macro_20/LangBlock_1
+gyro_fir_taps,8,count,Spacecraft.xprt: Macro_21/cos_FirFilter_0..2
+gyro_fir_coefficient,0.125,1,Spacecraft.xprt: Macro_21/cos_FirFilter_0..2
+gyro_fir_period,0.001,s,Spacecraft.xprt: Macro_21/cos_FirFilter_0..2
+gyro_sample_period,0.008,s,Spacecraft.xprt: Macro_21/DiskrExtrapolator_1
+gyro_noise_sigma,0.0002927,rad/s,Spacecraft.xprt: Macro_21/GaussNoise_source_0
+gyro_quantization_step,0.00010908308,rad/s,Spacecraft.xprt: Macro_21/ValueQuant_0
+star_sample_period,0.5,s,Spacecraft.xprt: Macro_22
+star_sigma_x,2.42407e-5,rad,Spacecraft.xprt: Macro_22/GaussNoise_source_0
+star_sigma_y,2.42407e-5,rad,Spacecraft.xprt: Macro_22/GaussNoise_source_0
+star_sigma_z,0.000266648,rad,Spacecraft.xprt: Macro_22/GaussNoise_source_0
+star_max_rate_squared,0.00274155677808,(rad/s)^2,Spacecraft.xprt: Macro_22/LangBlock_0
+star_sun_cosine_max,0.8290375726,1,Spacecraft.xprt: Macro_22/LangBlock_0
+mekf_period,0.001,s,Spacecraft.xprt: Macro_23/LangBlock_1
+mekf_initial_covariance_diagonal,0.0003046174198,rad^2,Spacecraft.xprt: Macro_23/DiskrDelay_2
+mekf_process_covariance_per_tick,6.8539e-13,rad^2,Spacecraft.xprt: Macro_23/LangBlock_1
+mekf_R_x,5.8761e-10,rad^2,Spacecraft.xprt: Macro_23/LangBlock_0
+mekf_R_y,5.8761e-10,rad^2,Spacecraft.xprt: Macro_23/LangBlock_0
+mekf_R_z,7.1100e-8,rad^2,Spacecraft.xprt: Macro_23/LangBlock_0

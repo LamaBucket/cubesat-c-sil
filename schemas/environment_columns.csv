@@ -1,0 +1,12 @@
+order,column,unit
+1,time_abs_s,s
+2,radius_m,m
+3,rhat_o0_x,1
+4,rhat_o0_y,1
+5,rhat_o0_z,1
+6,B_o0_x_T,T
+7,B_o0_y_T,T
+8,B_o0_z_T,T
+9,sun_o0_x,1
+10,sun_o0_y,1
+11,sun_o0_z,1

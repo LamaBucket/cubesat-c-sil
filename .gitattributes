@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Original model files and datasets retain exact bytes for SHA256 audits.
+sources/** -text -whitespace linguist-vendored
+*.pdf binary
+*.png binary
+*.svg -whitespace

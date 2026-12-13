@@ -1,0 +1,10 @@
+case_id,analysis_profile,title,model_config,environment_profile,initial_profile,warmup_s,duration_s,plant_substep_s,log_period_s,seed,inputs_csv,comparison_case
+B00,nominal,Номинальное сопровождение,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B00.csv,none
+B01,reference_step,Ступень уставки 10 градусов,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B01.csv,B00
+B02,detumble,Гашение начальной закрутки,configs/reference_simintech.csv,analytic_demo,detumble,0,500,0.001,0.01,20261212,experiments/inputs/B02.csv,none
+B03,gyro_noise,Шум гироскопа в три раза,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B03.csv,B00
+B04,star_noise,Шум звездного датчика в три раза,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B04.csv,B00
+B05,star_dropout,Потеря звездных кадров,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B05.csv,B00
+B06,external_torque,Дополнительный внешний момент,configs/reference_simintech.csv,analytic_demo,tracking,300,500,0.001,0.01,20261212,experiments/inputs/B06.csv,B00
+B07_OFF,unloading,Разгрузка выключена,configs/reference_simintech.csv,analytic_demo,unload,0,5680,0.001,0.1,20261212,experiments/inputs/B07_OFF.csv,B07_ON
+B07_ON,unloading,Разгрузка включена,configs/reference_simintech.csv,analytic_demo,unload,0,5680,0.001,0.1,20261212,experiments/inputs/B07_ON.csv,B07_OFF

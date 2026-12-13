@@ -1,0 +1,4 @@
+time_s,ref_roll_deg,ref_pitch_deg,ref_yaw_deg,disturbance_x_Nm,disturbance_y_Nm,disturbance_z_Nm,gyro_noise_scale,star_noise_scale,gyro_bias_x_rad_s,gyro_bias_y_rad_s,gyro_bias_z_rad_s,star_dropout,unload_enabled
+0,0,0,0,0,0,0,1,1,0,0,0,0,1
+100,10,0,0,0,0,0,1,1,0,0,0,0,1
+500,10,0,0,0,0,0,1,1,0,0,0,0,1

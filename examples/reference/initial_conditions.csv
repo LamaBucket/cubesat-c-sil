@@ -1,0 +1,415 @@
+case_id,initial_profile,stage,time_abs_s,key,label,component,value,unit,status,source
+B00,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B00,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B00,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B00,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B00,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B00,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B00,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B00,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B00,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B00,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B00,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B00,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B00,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B00,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B01,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B01,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B01,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B01,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B01,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B01,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B01,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B01,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B01,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B01,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B01,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B01,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B01,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B01,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B02,detumble,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.2,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.01,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,0.2,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.2,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.01,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,0.2,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B02,detumble,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B02,detumble,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B02,detumble,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B02,detumble,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B02,detumble,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B02,detumble,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B02,detumble,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B02,detumble,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B02,detumble,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B02,detumble,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B02,detumble,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,telemetry.csv при t=0 после коррекции
+B02,detumble,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,telemetry.csv при t=0 после коррекции
+B02,detumble,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,telemetry.csv при t=0 после коррекции
+B03,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B03,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B03,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B03,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B03,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B03,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B03,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B03,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B03,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B03,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B03,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B03,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B03,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B03,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B04,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B04,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B04,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B04,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B04,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B04,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B04,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B04,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B04,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B04,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B04,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B04,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B04,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B04,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B05,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B05,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B05,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B05,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B05,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B05,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B05,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B05,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B05,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B05,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B05,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B05,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B05,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B05,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B06,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],w,0.9862470471718087,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],x,-3.7785992239727406e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],y,3.4140109828176686e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_true,Истинная ориентация q [w;x;y;z],z,-0.16527782901848417,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.986245911907845,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],x,-8.755884955797661e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],y,4.066733136957531e-05,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,q_hat,Оценка MEKF q [w;x;y;z],z,-0.16528460156519675,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,7.377341631920371e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,4.432502922304777e-06,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.0011176995009166211,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],x,-1.057046022571672e-06,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],y,-8.185199994002736e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,h,Накопленный момент маховиков [X;Y;Z],z,6.665850713160538e-07,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B06,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],x,-5.139225809865525e-07,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],y,-7.192587064212056e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,observed,300.0,u_actual,Фактический момент роторов [X;Y;Z],z,1.8400172061739898e-06,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B06,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B06,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B06,tracking,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B06,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,0.0021140920451433436,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B06,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0016370399988005471,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B06,tracking,observed,300.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0013331701426321076,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B06,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B06,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B06,tracking,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B06,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,3.089971423093985e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B06,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,3.0899714206744865e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B06,tracking,observed,300.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,4.7677793208634936e-09,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_OFF,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.9999999946298269,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],x,5.0768033808217696e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],y,5.597814091611991e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],z,0.00010335974444923046,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.049,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],x,0.049,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_OFF,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_OFF,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,98.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_OFF,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_OFF,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_OFF,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,98.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_OFF,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_OFF,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_OFF,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_OFF,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_OFF,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_OFF,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,5.876088750017154e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_OFF,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,5.876088746063786e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_OFF,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,7.108340859710404e-08,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_ON,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],w,1.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],x,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],y,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_true,Истинная ориентация q [w;x;y;z],z,0.0,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],w,1.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],x,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],y,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,q_hat,Оценка MEKF q [w;x;y;z],z,0.0,1,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],w,0.9999999946298269,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],x,5.0768033808217696e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],y,5.597814091611991e-06,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,q_hat,Оценка MEKF q [w;x;y;z],z,0.00010335974444923046,1,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],x,0.0,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],y,0.0,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,omega_body,Угловая скорость корпуса [X;Y;Z],z,-0.001106783615,рад/с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],x,0.049,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],x,0.049,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],y,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,h,Накопленный момент маховиков [X;Y;Z],z,0.0,Н·м·с,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,configured,0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,Снимок experiments/initial_states.csv в run_metadata.json
+B07_ON,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],x,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],y,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,observed,0.0,u_actual,Фактический момент роторов [X;Y;Z],z,0.0,Н·м,ok,"telemetry.csv: первый такт локального t=0, после обработки цифровых событий"
+B07_ON,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,98.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_ON,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_ON,unload,configured,0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,НУ h и предел из снимка конфигурации запуска
+B07_ON,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],x,98.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_ON,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],y,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_ON,unload,observed,0.0,h_capacity_pct,Заполнение ресурса |hᵢ|/Hmax [X;Y;Z],z,0.0,%,ok,telemetry.csv при t=0 и предел из снимка конфигурации запуска
+B07_ON,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_ON,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_ON,unload,configured,0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,0.0003046174198,рад²,ok,"Снимок конфигурации запуска, mekf_initial_covariance_diagonal"
+B07_ON,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],x,5.876088750017154e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_ON,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],y,5.876088746063786e-10,рад²,ok,telemetry.csv при t=0 после коррекции
+B07_ON,unload,observed,0.0,P_diagonal,Диагональ ковариации MEKF [XX;YY;ZZ],z,7.108340859710404e-08,рад²,ok,telemetry.csv при t=0 после коррекции

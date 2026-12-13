@@ -1,0 +1,156 @@
+file,order,column,type,unit,meaning
+telemetry.csv,1,time_s,float64,s,Локальное время опыта
+telemetry.csv,2,time_abs_s,float64,s,Абсолютное время среды от начала прогрева
+telemetry.csv,3,tick_abs,uint64,count,Абсолютный номер миллисекундного такта
+telemetry.csv,4,ref_roll_deg,float64,deg,Уставка относительно надирной ориентации; Euler ZYX; roll
+telemetry.csv,5,ref_pitch_deg,float64,deg,Уставка относительно надирной ориентации; Euler ZYX; pitch
+telemetry.csv,6,ref_yaw_deg,float64,deg,Уставка относительно надирной ориентации; Euler ZYX; yaw
+telemetry.csv,7,true_roll_deg,float64,deg,Истинные углы относительно надирной ориентации; Euler ZYX; roll
+telemetry.csv,8,true_pitch_deg,float64,deg,Истинные углы относительно надирной ориентации; Euler ZYX; pitch
+telemetry.csv,9,true_yaw_deg,float64,deg,Истинные углы относительно надирной ориентации; Euler ZYX; yaw
+telemetry.csv,10,est_roll_deg,float64,deg,Оцененные углы относительно надирной ориентации; Euler ZYX; roll
+telemetry.csv,11,est_pitch_deg,float64,deg,Оцененные углы относительно надирной ориентации; Euler ZYX; pitch
+telemetry.csv,12,est_yaw_deg,float64,deg,Оцененные углы относительно надирной ориентации; Euler ZYX; yaw
+telemetry.csv,13,q_true_w,float64,1,Quaternion q_true; Hamilton scalar first; body/reference to O0; component w
+telemetry.csv,14,q_true_x,float64,1,Quaternion q_true; Hamilton scalar first; body/reference to O0; component x
+telemetry.csv,15,q_true_y,float64,1,Quaternion q_true; Hamilton scalar first; body/reference to O0; component y
+telemetry.csv,16,q_true_z,float64,1,Quaternion q_true; Hamilton scalar first; body/reference to O0; component z
+telemetry.csv,17,q_hat_w,float64,1,Quaternion q_hat; Hamilton scalar first; body/reference to O0; component w
+telemetry.csv,18,q_hat_x,float64,1,Quaternion q_hat; Hamilton scalar first; body/reference to O0; component x
+telemetry.csv,19,q_hat_y,float64,1,Quaternion q_hat; Hamilton scalar first; body/reference to O0; component y
+telemetry.csv,20,q_hat_z,float64,1,Quaternion q_hat; Hamilton scalar first; body/reference to O0; component z
+telemetry.csv,21,q_ref_w,float64,1,Quaternion q_ref; Hamilton scalar first; body/reference to O0; component w
+telemetry.csv,22,q_ref_x,float64,1,Quaternion q_ref; Hamilton scalar first; body/reference to O0; component x
+telemetry.csv,23,q_ref_y,float64,1,Quaternion q_ref; Hamilton scalar first; body/reference to O0; component y
+telemetry.csv,24,q_ref_z,float64,1,Quaternion q_ref; Hamilton scalar first; body/reference to O0; component z
+telemetry.csv,25,q_nadir_w,float64,1,Quaternion q_nadir; Hamilton scalar first; body/reference to O0; component w
+telemetry.csv,26,q_nadir_x,float64,1,Quaternion q_nadir; Hamilton scalar first; body/reference to O0; component x
+telemetry.csv,27,q_nadir_y,float64,1,Quaternion q_nadir; Hamilton scalar first; body/reference to O0; component y
+telemetry.csv,28,q_nadir_z,float64,1,Quaternion q_nadir; Hamilton scalar first; body/reference to O0; component z
+telemetry.csv,29,omega_true_x_rad_s,float64,rad/s,Истинная угловая скорость в корпусе; component x
+telemetry.csv,30,omega_true_y_rad_s,float64,rad/s,Истинная угловая скорость в корпусе; component y
+telemetry.csv,31,omega_true_z_rad_s,float64,rad/s,Истинная угловая скорость в корпусе; component z
+telemetry.csv,32,omega_measured_x_rad_s,float64,rad/s,Удерживаемое измерение гироскопа; component x
+telemetry.csv,33,omega_measured_y_rad_s,float64,rad/s,Удерживаемое измерение гироскопа; component y
+telemetry.csv,34,omega_measured_z_rad_s,float64,rad/s,Удерживаемое измерение гироскопа; component z
+telemetry.csv,35,omega_ref_body_true_x_rad_s,float64,rad/s,Заданная скорость в истинных корпусных осях; только observer; component x
+telemetry.csv,36,omega_ref_body_true_y_rad_s,float64,rad/s,Заданная скорость в истинных корпусных осях; только observer; component y
+telemetry.csv,37,omega_ref_body_true_z_rad_s,float64,rad/s,Заданная скорость в истинных корпусных осях; только observer; component z
+telemetry.csv,38,omega_ref_body_est_x_rad_s,float64,rad/s,Заданная скорость в оцененных корпусных осях; вход PD; component x
+telemetry.csv,39,omega_ref_body_est_y_rad_s,float64,rad/s,Заданная скорость в оцененных корпусных осях; вход PD; component y
+telemetry.csv,40,omega_ref_body_est_z_rad_s,float64,rad/s,Заданная скорость в оцененных корпусных осях; вход PD; component z
+telemetry.csv,41,u_req_x_Nm,float64,N*m,Запрошенный PD момент на роторе; component x
+telemetry.csv,42,u_req_y_Nm,float64,N*m,Запрошенный PD момент на роторе; component y
+telemetry.csv,43,u_req_z_Nm,float64,N*m,Запрошенный PD момент на роторе; component z
+telemetry.csv,44,u_cmd_x_Nm,float64,N*m,Команда привода после обоих ограничителей; component x
+telemetry.csv,45,u_cmd_y_Nm,float64,N*m,Команда привода после обоих ограничителей; component y
+telemetry.csv,46,u_cmd_z_Nm,float64,N*m,Команда привода после обоих ограничителей; component z
+telemetry.csv,47,u_actual_x_Nm,float64,N*m,Фактический момент на роторе; корпус получает противоположный; component x
+telemetry.csv,48,u_actual_y_Nm,float64,N*m,Фактический момент на роторе; корпус получает противоположный; component y
+telemetry.csv,49,u_actual_z_Nm,float64,N*m,Фактический момент на роторе; корпус получает противоположный; component z
+telemetry.csv,50,h_true_x_Nms,float64,N*m*s,Истинный момент роторов; component x
+telemetry.csv,51,h_true_y_Nms,float64,N*m*s,Истинный момент роторов; component y
+telemetry.csv,52,h_true_z_Nms,float64,N*m*s,Истинный момент роторов; component z
+telemetry.csv,53,h_telemetry_x_Nms,float64,N*m*s,Телеметрия момента на вход разгрузки; базовый адаптер идеален; component x
+telemetry.csv,54,h_telemetry_y_Nms,float64,N*m*s,Телеметрия момента на вход разгрузки; базовый адаптер идеален; component y
+telemetry.csv,55,h_telemetry_z_Nms,float64,N*m*s,Телеметрия момента на вход разгрузки; базовый адаптер идеален; component z
+telemetry.csv,56,Mtest_x_Nm,float64,N*m,Дополнительный внешний момент в корпусе; component x
+telemetry.csv,57,Mtest_y_Nm,float64,N*m,Дополнительный внешний момент в корпусе; component y
+telemetry.csv,58,Mtest_z_Nm,float64,N*m,Дополнительный внешний момент в корпусе; component z
+telemetry.csv,59,Mgg_x_Nm,float64,N*m,Гравитационно-градиентный момент в корпусе; component x
+telemetry.csv,60,Mgg_y_Nm,float64,N*m,Гравитационно-градиентный момент в корпусе; component y
+telemetry.csv,61,Mgg_z_Nm,float64,N*m,Гравитационно-градиентный момент в корпусе; component z
+telemetry.csv,62,Mmag_x_Nm,float64,N*m,Физический магнитный момент в корпусе; component x
+telemetry.csv,63,Mmag_y_Nm,float64,N*m,Физический магнитный момент в корпусе; component y
+telemetry.csv,64,Mmag_z_Nm,float64,N*m,Физический магнитный момент в корпусе; component z
+telemetry.csv,65,m_cmd_x_Am2,float64,A*m^2,Команда магнитного диполя; component x
+telemetry.csv,66,m_cmd_y_Am2,float64,A*m^2,Команда магнитного диполя; component y
+telemetry.csv,67,m_cmd_z_Am2,float64,A*m^2,Команда магнитного диполя; component z
+telemetry.csv,68,B_body_true_x_T,float64,T,Истинное магнитное поле в корпусе; component x
+telemetry.csv,69,B_body_true_y_T,float64,T,Истинное магнитное поле в корпусе; component y
+telemetry.csv,70,B_body_true_z_T,float64,T,Истинное магнитное поле в корпусе; component z
+telemetry.csv,71,B_body_measured_x_T,float64,T,Поле на вход алгоритма; базовый адаптер идеален; component x
+telemetry.csv,72,B_body_measured_y_T,float64,T,Поле на вход алгоритма; базовый адаптер идеален; component y
+telemetry.csv,73,B_body_measured_z_T,float64,T,Поле на вход алгоритма; базовый адаптер идеален; component z
+telemetry.csv,74,h_norm_Nms,float64,N*m*s,Норма истинного вектора h
+telemetry.csv,75,attitude_command_error_deg,float64,deg,Полный угол между q_ref и q_true
+telemetry.csv,76,estimation_error_deg,float64,deg,Полный угол между q_hat и q_true
+telemetry.csv,77,camera_to_command_deg,float64,deg,Угол между фактической и заданной осью камеры
+telemetry.csv,78,camera_to_nadir_deg,float64,deg,Угол фактической оси камеры к надиру
+telemetry.csv,79,gyro_noise_scale,float64,1,Действующий масштаб стандартного отклонения гироскопа
+telemetry.csv,80,star_noise_scale,float64,1,Действующий масштаб стандартного отклонения звездного датчика
+telemetry.csv,81,q_true_norm_before_normalization,float64,1,Норма результата предшествующего физического шага до нормировки
+telemetry.csv,82,gyro_new,bool01,1,"gyro_new; флаг текущего такта, не длительность события"
+telemetry.csv,83,star_new,bool01,1,"star_new; флаг текущего такта, не длительность события"
+telemetry.csv,84,star_physical_valid,bool01,1,"star_physical_valid; флаг текущего такта, не длительность события"
+telemetry.csv,85,star_effective_valid,bool01,1,"star_effective_valid; флаг текущего такта, не длительность события"
+telemetry.csv,86,star_forced_dropout,bool01,1,"star_forced_dropout; флаг текущего такта, не длительность события"
+telemetry.csv,87,star_used_by_filter,bool01,1,"star_used_by_filter; флаг текущего такта, не длительность события"
+telemetry.csv,88,unload_enabled,bool01,1,"unload_enabled; флаг текущего такта, не длительность события"
+telemetry.csv,89,gyro_sequence,uint64,count,Номер последнего планового отсчета/кадра; начинается с 0
+telemetry.csv,90,star_sequence,uint64,count,Номер последнего планового отсчета/кадра; начинается с 0
+telemetry.csv,91,torque_limited_x,bool01,1,torque_limited для оси x
+telemetry.csv,92,torque_limited_y,bool01,1,torque_limited для оси y
+telemetry.csv,93,torque_limited_z,bool01,1,torque_limited для оси z
+telemetry.csv,94,momentum_blocked_x,bool01,1,momentum_blocked для оси x
+telemetry.csv,95,momentum_blocked_y,bool01,1,momentum_blocked для оси y
+telemetry.csv,96,momentum_blocked_z,bool01,1,momentum_blocked для оси z
+telemetry.csv,97,P_xx_rad2,float64,rad^2,Диагональ ковариации после коррекции текущего времени
+telemetry.csv,98,P_yy_rad2,float64,rad^2,Диагональ ковариации после коррекции текущего времени
+telemetry.csv,99,P_zz_rad2,float64,rad^2,Диагональ ковариации после коррекции текущего времени
+gyro_samples.csv,1,time_s,float64,s,Локальное время опыта
+gyro_samples.csv,2,time_abs_s,float64,s,Абсолютное время среды от начала прогрева
+gyro_samples.csv,3,sequence,uint64,count,Номер нового отсчета на абсолютной сетке 8 мс
+gyro_samples.csv,4,omega_true_x_rad_s,float64,rad/s,Истинная мгновенная скорость; component x
+gyro_samples.csv,5,omega_true_y_rad_s,float64,rad/s,Истинная мгновенная скорость; component y
+gyro_samples.csv,6,omega_true_z_rad_s,float64,rad/s,Истинная мгновенная скорость; component z
+gyro_samples.csv,7,pre_noise_average_x_rad_s,float64,rad/s,Выход FIR до добавления bias и шума; component x
+gyro_samples.csv,8,pre_noise_average_y_rad_s,float64,rad/s,Выход FIR до добавления bias и шума; component y
+gyro_samples.csv,9,pre_noise_average_z_rad_s,float64,rad/s,Выход FIR до добавления bias и шума; component z
+gyro_samples.csv,10,bias_x_rad_s,float64,rad/s,Тестовое смещение измерения; component x
+gyro_samples.csv,11,bias_y_rad_s,float64,rad/s,Тестовое смещение измерения; component y
+gyro_samples.csv,12,bias_z_rad_s,float64,rad/s,Тестовое смещение измерения; component z
+gyro_samples.csv,13,sigma_x_rad_s,float64,rad/s,Примененное стандартное отклонение; component x
+gyro_samples.csv,14,sigma_y_rad_s,float64,rad/s,Примененное стандартное отклонение; component y
+gyro_samples.csv,15,sigma_z_rad_s,float64,rad/s,Примененное стандартное отклонение; component z
+gyro_samples.csv,16,noise_z_x,float64,1,"Базовый нормальный шум N(0,1); component x"
+gyro_samples.csv,17,noise_z_y,float64,1,"Базовый нормальный шум N(0,1); component y"
+gyro_samples.csv,18,noise_z_z,float64,1,"Базовый нормальный шум N(0,1); component z"
+gyro_samples.csv,19,omega_measured_x_rad_s,float64,rad/s,Отсчет после bias noise и квантования; component x
+gyro_samples.csv,20,omega_measured_y_rad_s,float64,rad/s,Отсчет после bias noise и квантования; component y
+gyro_samples.csv,21,omega_measured_z_rad_s,float64,rad/s,Отсчет после bias noise и квантования; component z
+star_frames.csv,1,time_s,float64,s,Локальное время опыта
+star_frames.csv,2,time_abs_s,float64,s,Абсолютное время среды от начала прогрева
+star_frames.csv,3,sequence,uint64,count,Номер планового кадра на абсолютной сетке 500 мс
+star_frames.csv,4,q_true_w,float64,1,q_true в момент кадра; q_hat после коррекции; component w
+star_frames.csv,5,q_true_x,float64,1,q_true в момент кадра; q_hat после коррекции; component x
+star_frames.csv,6,q_true_y,float64,1,q_true в момент кадра; q_hat после коррекции; component y
+star_frames.csv,7,q_true_z,float64,1,q_true в момент кадра; q_hat после коррекции; component z
+star_frames.csv,8,q_star_w,float64,1,q_star в момент кадра; q_hat после коррекции; component w
+star_frames.csv,9,q_star_x,float64,1,q_star в момент кадра; q_hat после коррекции; component x
+star_frames.csv,10,q_star_y,float64,1,q_star в момент кадра; q_hat после коррекции; component y
+star_frames.csv,11,q_star_z,float64,1,q_star в момент кадра; q_hat после коррекции; component z
+star_frames.csv,12,q_hat_w,float64,1,q_hat в момент кадра; q_hat после коррекции; component w
+star_frames.csv,13,q_hat_x,float64,1,q_hat в момент кадра; q_hat после коррекции; component x
+star_frames.csv,14,q_hat_y,float64,1,q_hat в момент кадра; q_hat после коррекции; component y
+star_frames.csv,15,q_hat_z,float64,1,q_hat в момент кадра; q_hat после коррекции; component z
+star_frames.csv,16,sigma_x_rad,float64,rad,Примененное стандартное отклонение углового шума; component x
+star_frames.csv,17,sigma_y_rad,float64,rad,Примененное стандартное отклонение углового шума; component y
+star_frames.csv,18,sigma_z_rad,float64,rad,Примененное стандартное отклонение углового шума; component z
+star_frames.csv,19,noise_z_x,float64,1,"Базовый нормальный шум N(0,1); component x"
+star_frames.csv,20,noise_z_y,float64,1,"Базовый нормальный шум N(0,1); component y"
+star_frames.csv,21,noise_z_z,float64,1,"Базовый нормальный шум N(0,1); component z"
+star_frames.csv,22,physical_valid,bool01,1,Признак кадра: physical_valid
+star_frames.csv,23,forced_dropout,bool01,1,Признак кадра: forced_dropout
+star_frames.csv,24,effective_valid,bool01,1,Признак кадра: effective_valid
+star_frames.csv,25,used_by_filter,bool01,1,Признак кадра: used_by_filter
+star_frames.csv,26,measurement_error_deg,float64,deg,Полный угол q_star к q_true; только host observer
+star_frames.csv,27,estimation_error_deg,float64,deg,Полный угол q_hat к q_true после текущей коррекции
+metrics.csv,1,case_id,text,1,Идентификатор прогона
+metrics.csv,2,metric,text,1,Однозначное имя показателя с осью при необходимости
+metrics.csv,3,value,optional_float64,see unit,Пусто только при status not_reached/not_applicable/invalid
+metrics.csv,4,unit,text,1,Единица значения
+metrics.csv,5,window_start_s,float64,s,Начало окна локального времени
+metrics.csv,6,window_end_s,float64,s,Конец окна локального времени
+metrics.csv,7,status,text,1,ok / not_reached / not_applicable / invalid
+metrics.csv,8,comment,text,1,Краткое объяснение результата или отсутствия значения

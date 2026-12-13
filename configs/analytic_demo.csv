@@ -1,0 +1,10 @@
+parameter,value,unit,provenance
+orbit_radius_m,6878136.3,m,Project circular orbit
+orbit_rate_rad_s,0.001106783615,rad/s,Spacecraft.xprt reference
+inclination_deg,28.5,deg,Project orbital inclination
+dipole_field_scale_T,25e-6,T,New synthetic test-environment assumption
+sun_o0_x,1,1,New constant-direction test assumption
+sun_o0_y,0,1,New constant-direction test assumption
+sun_o0_z,0,1,New constant-direction test assumption
+evaluation,analytic,enum,Evaluate formulas at requested absolute time
+sampled_export_period_s,1,s,Audit export only; not solver input interpolation

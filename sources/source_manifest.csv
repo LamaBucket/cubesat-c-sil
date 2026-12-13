@@ -1,0 +1,4 @@
+path,size_bytes,sha256,role
+sources/Spacecraft.xprt,15398729,134713f19fa5366005c53b0aff43cc69e64fef02ddeb25b3e8441ead97bdd519,Основная модель SimInTech
+sources/PSU_магнтиная_разгрузка.xprt,8359772,ff1d65f6ac113afc535ee13afb65eaac3c8a86b68686c93822d9f0902d8f654c,Ранняя модель магнитной разгрузки
+sources/Документация_версия1_ПСУ(1).pdf,1759011,a38a343bc6265d81f43dac8e641ba02628db7f0f91c65b69acfd4aad6610e3fa,Описание математической модели

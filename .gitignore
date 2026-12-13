@@ -1,0 +1,42 @@
+# Local environments, build products and generated runs
+.venv/
+venv/
+.mplconfig/
+__pycache__/
+*.py[cod]
+/build*/
+/results/
+/reports/
+/exports/
+/tmp/
+/artifacts/
+/src.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Agent/editor state and local credentials
+.agent-context/
+.agents/
+.codex/
+AGENTS.md
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+
+# Preserve local handoff/history; publish the technical documentation only
+/docs/*
+!/docs/architecture.md
+!/docs/experiments.md
+!/docs/csv-and-cli.md
+!/docs/stm32.md
+!/docs/traceability.md
+!/docs/reporting.md
+!/docs/initial-conditions.md
+!/docs/hardware.md
+/sources/CubeSat_Hardware_Context.md
+/sources/CubeSat_6U_electrical_v0.1.md
+/experiments/environment/*.provenance.json

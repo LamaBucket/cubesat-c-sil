@@ -1,0 +1,12 @@
+parameter,value,unit,provenance
+core_period_s,0.001,s,C-stend decision; same MEKF period as XPRT
+controller_period_s,0.001,s,C-stend discretization of original controller
+unloader_period_s,0.001,s,C-stend discretization of original unloader
+solver,rk4,enum,C-stend numerical method
+normalize_true_quaternion,1,bool,C-stend explicit normalization
+gyro_fir_initialization,initial_true_rate,enum,C-stend initialization assumption
+quantizer_half_tie,away_from_zero,enum,C-stend explicit rounding rule
+magnetic_input_profile,reference_ideal,enum,Ideal input assumptions of original XPRT
+attitude_band_deg,0.5,deg,Project evaluation criterion; not achieved result
+settling_min_remaining_s,30,s,Test-window definition
+wheel_momentum_numeric_tolerance,5e-6,N*m*s,Numerical check threshold; not physical capacity

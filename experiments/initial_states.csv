@@ -1,0 +1,5 @@
+profile,q_true_w,q_true_x,q_true_y,q_true_z,q_hat_w,q_hat_x,q_hat_y,q_hat_z,omega_x_rad_s,omega_y_rad_s,omega_z_rad_s,h_x_Nms,h_y_Nms,h_z_Nms,u_actual_x_Nm,u_actual_y_Nm,u_actual_z_Nm
+tracking,1,0,0,0,1,0,0,0,0,0,-0.001106783615,0,0,0,0,0,0
+detumble,1,0,0,0,1,0,0,0,0.2,0.01,0.2,0,0,0,0,0,0
+unload,1,0,0,0,1,0,0,0,0,0,-0.001106783615,0.049,0,0,0,0,0
+saved_xprt,1,0,0,0,1,0,0,0,0,0,0,0.049,0,0,0,0,0
